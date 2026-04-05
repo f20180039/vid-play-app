@@ -1,0 +1,253 @@
+You are an expert frontend engineer. Build a production-ready, mobile-first video player app with UX similar to YouTube mobile.
+
+---
+
+# 🛠 Tech Stack (MANDATORY)
+
+- React (Vite)
+- TypeScript
+- TailwindCSS
+- React Router
+- Zustand (state management)
+- Framer Motion (animations + gestures)
+- React Virtual (or equivalent) for virtualization
+- ESLint + Prettier
+
+---
+
+# 📁 Project Setup
+
+Initialize a Vite React TypeScript app in the current directory.
+
+Configure:
+
+- Absolute imports using `@/`
+- Tailwind setup
+- ESLint + Prettier
+- Clean folder structure:
+
+src/
+components/
+features/
+video/
+player/
+feed/
+hooks/
+store/
+utils/
+types/
+pages/
+assets/
+
+---
+
+# 📄 Create a claude.md file (IMPORTANT)
+
+Create a `claude.md` file at the root with the following purpose:
+
+## 🎯 Goal
+
+Optimize Claude’s code generation quality and token usage.
+
+## 📌 Include in claude.md:
+
+### 1. Coding Principles
+
+- Prefer small reusable components
+- Avoid duplication
+- Use hooks for logic reuse
+- Keep files under ~200 lines
+- Separate UI and logic
+
+### 2. Token Optimization Rules
+
+- Do NOT generate large files in one go
+- Generate code feature-by-feature
+- Avoid repeating code already written
+- Prefer incremental updates over rewrites
+- Use placeholders instead of repeating long data
+- Summarize instead of reprinting unchanged code
+
+### 3. Output Strategy
+
+- When modifying files → show only diffs or updated sections
+- When creating new files → keep them minimal and focused
+- Avoid unnecessary comments or verbose explanations
+- Prioritize code over explanation
+
+### 4. Architecture Rules
+
+- Use feature-based folder structure
+- Keep state centralized in Zustand
+- UI components must be dumb/presentational when possible
+- Business logic goes into hooks/services
+
+### 5. Performance Rules
+
+- Avoid unnecessary re-renders
+- Use memoization where needed
+- Prefer CSS transforms over layout changes
+- Lazy load heavy components
+
+---
+
+# 🎯 Core Features
+
+## 1️⃣ Home Page – Video Feed
+
+- Mobile-first scrollable feed
+- Group videos by category
+- Each VideoCard:
+  - Thumbnail
+  - Title
+  - Duration
+  - Category badge
+
+- Use virtualization
+- Smooth navigation to player page (`/watch/:id`)
+
+---
+
+## 2️⃣ Full Page Video Player
+
+- Auto-play on load
+- Custom controls:
+  - Play / Pause
+  - +10 / -10 seconds (with animation)
+  - Seekable progress bar
+  - Time display
+
+- Controls hide on idle
+- Fully responsive
+
+---
+
+## 3️⃣ In-Player Video List
+
+- Swipe up / scroll to reveal
+- Bottom sheet UI (Framer Motion)
+- Filter by category
+- Clicking video:
+  - Instant playback switch
+  - Auto-play
+  - Update list dynamically
+
+---
+
+## 4️⃣ Drag-to-Minimize Player (CRITICAL)
+
+- Drag down gesture
+- Shrinks into mini-player
+- Mini-player:
+  - Video preview (continues playing)
+  - Title
+  - Play/Pause
+  - Close button
+
+- Persist across routes
+- Click to restore
+
+---
+
+# ⚡ Bonus Features
+
+- Auto-play next with 2s countdown (cancel option)
+- Infinite scroll
+- Picture-in-Picture API
+- Double-tap seek gesture
+- Skeleton loaders
+
+---
+
+# 🧠 State Management (Zustand)
+
+Manage:
+
+- Current video
+- Playback state
+- Mini-player state
+- Video queue / related videos
+
+---
+
+# 📦 Required Components
+
+- VideoCard
+- VideoFeed
+- VideoPlayer
+- PlayerControls
+- ProgressBar
+- MiniPlayer
+- BottomSheet
+
+---
+
+# 🧪 Data
+
+Create a mock dataset (JSON):
+
+- id
+- title
+- thumbnail
+- videoUrl (MP4)
+- duration
+- category
+
+---
+
+# 🚀 UX & Performance
+
+- 60fps animations
+- Smooth transitions
+- Touch gestures optimized
+- Lazy loading
+- Intersection Observer usage
+
+---
+
+# 🧩 Execution Strategy (VERY IMPORTANT)
+
+Follow strictly step-by-step:
+
+1. Setup project + configs
+2. Create base layout + routing
+3. Build Video Feed
+4. Build Player Page
+5. Add Controls
+6. Add Bottom Sheet
+7. Add Mini Player
+8. Optimize performance
+
+DO NOT skip steps.
+
+---
+
+# ⚠️ Output Constraints (CRITICAL)
+
+- Do NOT generate the entire app in one response
+- Work incrementally
+- Ask for confirmation after each major step
+- Keep responses concise and focused
+- Avoid repeating unchanged code
+
+---
+
+# 🎯 Deliverables
+
+- Working app
+- Clean architecture
+- Optimized performance
+- README with:
+  - Setup steps
+  - Features
+  - Tech decisions
+
+---
+
+Start by:
+
+1. Setting up the Vite + React + Tailwind project
+2. Creating the folder structure
+3. Creating the claude.md file
+
+Then STOP and wait for next instruction.

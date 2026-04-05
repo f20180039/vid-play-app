@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which pdftotext:*)",
+      "Bash(source ~/.zshrc && nvm use 22 && node --version && which node)",
+      "Bash(rm -rf node_modules package-lock.json && npm install)"
+    ]
+  }
+}
