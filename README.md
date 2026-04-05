@@ -51,16 +51,27 @@ npm run build
 npm run preview
 ```
 
-## 🎯 Features (Planned)
+## 🎯 Features
 
-- [ ] Video Feed with categories
-- [ ] Full-page video player
-- [ ] Custom video controls
-- [ ] Drag-to-minimize player
-- [ ] Bottom sheet video list
-- [ ] Auto-play next video
-- [ ] Mobile-first responsive design
-- [ ] Smooth animations and gestures
+### ✅ Completed
+- ✅ Video Feed with categories
+- ✅ Full-page video player with auto-play
+- ✅ Custom video controls (play/pause, +10/-10 skip, seekbar)
+- ✅ Drag-to-minimize player with mini player
+- ✅ Bottom sheet video list with category filters
+- ✅ Swipe gestures (swipe up for video list, drag down to minimize)
+- ✅ Mobile-first responsive design
+- ✅ Smooth animations using Framer Motion
+- ✅ Persistent mini player across routes
+- ✅ Controls auto-hide on idle
+
+### 🚧 To Be Implemented
+- [ ] Auto-play next video with countdown
+- [ ] Infinite scroll on feed
+- [ ] Picture-in-Picture API
+- [ ] Double-tap seek gesture
+- [ ] Skeleton loaders
+- [ ] Virtualization for long lists
 
 ## 📝 Development Guidelines
 

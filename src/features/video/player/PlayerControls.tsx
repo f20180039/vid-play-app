@@ -1,4 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
+import { useNavigate } from 'react-router-dom'
 import { ProgressBar } from './ProgressBar'
 import { formatDuration } from '@/utils/formatters'
 import { useVideoStore } from '@/store/videoStore'
@@ -20,7 +21,13 @@ export const PlayerControls = ({
   onSeek,
   onSkip,
 }: PlayerControlsProps) => {
-  const { isPlaying } = useVideoStore()
+  const navigate = useNavigate()
+  const { isPlaying, setMiniPlayer } = useVideoStore()
+
+  const handleBack = () => {
+    setMiniPlayer(true)
+    navigate('/')
+  }
 
   return (
     <AnimatePresence>
@@ -33,11 +40,15 @@ export const PlayerControls = ({
         >
           {/* Top Bar */}
           <div className="flex items-center justify-between">
-            <button className="text-white p-2 hover:bg-white/20 rounded-full transition-colors">
+            <button
+              onClick={handleBack}
+              className="text-white p-2 hover:bg-white/20 rounded-full transition-colors"
+            >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
               </svg>
             </button>
+            <p className="text-white text-sm opacity-70">Swipe down to minimize</p>
           </div>
 
           {/* Center Controls */}
